@@ -1,0 +1,400 @@
+/* Mera Coffee & Kitchen - Style Sheet */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8f4ef;
+  color: #333333;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #3b2a22;
+  color: #ffffff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: #f1e8df;
+  font-size: 15px;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background-color: #6f4e37;
+  color: #ffffff;
+}
+
+/* Hero Section */
+.hero {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  font-size: 17px;
+  max-width: 600px;
+  margin: 0 auto 22px auto;
+  color: #eeeeee;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #6f4e37;
+  color: #ffffff;
+  padding: 11px 22px;
+  border-radius: 5px;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #543a28;
+}
+
+.btn-outline {
+  display: inline-block;
+  border: 1px solid #ffffff;
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 15px;
+  margin-left: 10px;
+}
+
+.btn-outline:hover {
+  background-color: #ffffff;
+  color: #3b2a22;
+}
+
+/* Main Container & Sections */
+.container {
+  width: 90%;
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 45px 0;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 30px;
+  color: #3b2a22;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #666666;
+  font-size: 15px;
+  margin-bottom: 30px;
+}
+
+/* About Row on Home & About Page */
+.about-box {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #e5ddd3;
+}
+
+.about-box img {
+  width: 45%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.about-text h2 {
+  color: #3b2a22;
+  margin-bottom: 12px;
+  font-size: 26px;
+}
+
+.about-text p {
+  color: #555555;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+/* Cards Grid */
+.bg-cream {
+  background-color: #efe7dc;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e2d8cc;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 16px;
+}
+
+.card-body h3 {
+  color: #3b2a22;
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+
+.card-body p {
+  color: #666666;
+  font-size: 14px;
+}
+
+/* Simple Quote Banner */
+.quote-banner {
+  background-color: #543a28;
+  color: #ffffff;
+  text-align: center;
+  padding: 45px 20px;
+}
+
+.quote-banner h2 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.quote-banner p {
+  color: #e6d8cb;
+  font-size: 15px;
+}
+
+
+.gallery img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #ddd3c7;
+}
+
+/* Page Header for Inner Pages */
+.page-banner {
+  background-color: #4b362b;
+  color: #ffffff;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.page-banner h1 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.page-banner p {
+  color: #e6d8cb;
+  font-size: 15px;
+}
+
+/* Menu Table Style */
+.menu-box {
+  background-color: #ffffff;
+  border: 1px solid #e2d8cc;
+  border-radius: 8px;
+  padding: 25px;
+  margin-bottom: 25px;
+}
+
+.menu-box h2 {
+  color: #3b2a22;
+  font-size: 24px;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #6f4e37;
+  padding-bottom: 6px;
+}
+
+.menu-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.menu-table td {
+  padding: 12px 8px;
+  border-bottom: 1px solid #eeeeee;
+  vertical-align: top;
+}
+
+.menu-table tr:last-child td {
+  border-bottom: none;
+}
+
+.item-name {
+  font-weight: bold;
+  color: #333333;
+  font-size: 16px;
+}
+
+.item-desc {
+  color: #666666;
+  font-size: 13px;
+  margin-top: 3px;
+}
+
+.item-price {
+  text-align: right;
+  font-weight: bold;
+  color: #6f4e37;
+  white-space: nowrap;
+  font-size: 16px;
+}
+
+/* Contact & Forms */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.info-box,
+.form-box {
+  background-color: #ffffff;
+  border: 1px solid #e2d8cc;
+  border-radius: 8px;
+  padding: 25px;
+}
+
+.info-box h2,
+.form-box h2 {
+  color: #3b2a22;
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+
+.info-box p {
+  margin-bottom: 12px;
+  color: #555555;
+  font-size: 15px;
+}
+
+.form-box {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #3b2a22;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+.form-group textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+/* Pure CSS confirmation message without JS */
+.success-msg {
+  display: none;
+  margin-top: 15px;
+  padding: 12px;
+  background-color: #e6f4ea;
+  border: 1px solid #a8dab5;
+  color: #1e6b34;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.success-msg:target {
+  display: block;
+}
+
+/* Footer */
+.footer {
+  background-color: #3b2a22;
+  color: #e6d8cb;
+  text-align: center;
+  padding: 25px 15px;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.footer p {
+  margin-bottom: 8px;
+}
+
+.footer a {
+  color: #ffffff;
+  margin: 0 8px;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
